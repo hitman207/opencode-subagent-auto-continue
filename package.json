@@ -1,6 +1,6 @@
 {
   "name": "opencode-subagent-auto-continue",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Waits out provider limit windows and keeps the turn going, with quick controls in the TUI",
   "type": "module",
   "license": "MIT",
