@@ -1,0 +1,36 @@
+{
+  "name": "opencode-subagent-auto-continue",
+  "version": "0.1.0",
+  "description": "Waits out provider limit windows and keeps the turn going, with quick controls in the TUI",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts",
+    "./rpc": "./src/rpc.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test src/policy.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "author": "hitman207",
+  "keywords": "[opencode,opencode-plugin,subagents,auto-continue,rate-limit,retry,backoff]",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hitman207/opencode-subagent-auto-continue.git"
+  },
+  "homepage": "https://github.com/hitman207/opencode-subagent-auto-continue",
+  "bugs": {
+    "url": "https://github.com/hitman207/opencode-subagent-auto-continue/issues"
+  }
+}
